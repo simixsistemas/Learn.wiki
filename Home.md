@@ -1,1 +1,2 @@
-Welcome to the Learn wiki!
+- [Blazor](https://github.com/simixsistemas/Learn/wiki/Blazor)
+- [Maui](https://github.com/simixsistemas/Learn/wiki/Maui)
