@@ -1,0 +1,11 @@
+## Mini cursos
+- [Learn .NET MAUI - Full Course for Beginners](https://www.youtube.com/watch?v=DuNLR_NJv8U): Tutorial cobrindo o básico, do início ao fim, em 3h. Ótimo ponto de partida.
+
+## Canais do YouTube
+- [Just Blazor Programming](https://www.youtube.com/@justblazorprogramming)
+
+## Listas
+- [Awesome Blazor](https://github.com/AdrienTorris/awesome-blazor)
+
+## Blogs
+- [Blog oficial](https://devblogs.microsoft.com/dotnet/category/blazor/)
