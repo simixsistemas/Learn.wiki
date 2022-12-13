@@ -2,8 +2,9 @@ O Blazor é uma framework para criar uma interface do usuário web interativa do
 
 Utilizado no projeto [Simix.Ponto.Cloud](https://github.com/simixsistemas/Simix.Ponto.Cloud)
 
-## Mini cursos 📌
+## Principais referências 📌
 - [Full Blazor Basics Tutorial (Complete Blazor Basics Series)](https://www.youtube.com/watch?v=c6ptybb_IM8): Tutorial cobrindo o básico, do início ao fim, em 3h. Ótimo ponto de partida.
+- [Blazor - app building workshop](https://github.com/dotnet-presentations/blazor-workshop)
 
 ## Canais do YouTube
 - [Just Blazor Programming](https://www.youtube.com/@justblazorprogramming)
