@@ -4,15 +4,17 @@ Usando o .NET MAUI, você pode desenvolver aplicativos que podem ser executados 
 Utilizado no projeto [Simix.Ponto.App](https://github.com/simixsistemas/Simix.Ponto.App)
 
 ## Mini cursos 📌
-- [Full Blazor Basics Tutorial (Complete Blazor Basics Series)](https://www.youtube.com/watch?v=DuNLR_NJv8U): Tutorial cobrindo o básico, do início ao fim, em 4h. Ótimo ponto de partida.
+- [Learn .NET MAUI - Full Course for Beginners](https://www.youtube.com/watch?v=DuNLR_NJv8U): Tutorial cobrindo o básico, do início ao fim, em 4h. Ótimo ponto de partida.
 
 ## Canais do YouTube
 - [Gerald Versluis](https://www.youtube.com/c/GeraldVersluis)
 - [James Montemagno](https://www.youtube.com/@JamesMontemagno)
 - [Javier Suárez](https://www.youtube.com/c/JavierSu%C3%A1rezRuiz/videos)
 
-## Listas
+## Referências
 - [Awesome .NET MAUI](https://github.com/jsuarezruiz/awesome-dotnet-maui)
-
-## Blogs
 - [Blog oficial](https://devblogs.microsoft.com/dotnet/category/maui/)
+
+## Exemplos
+- [.NET MAUI Samples](https://github.com/dotnet/maui-samples)
+- [dotnet-maui-workshop](https://github.com/dotnet-presentations/dotnet-maui-workshop/tree/main/Finish)
