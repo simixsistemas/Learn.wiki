@@ -6,6 +6,7 @@ Utilizado no projeto [Simix.Ponto.App](https://github.com/simixsistemas/Simix.Po
 ## Principais referências 📌
 - [Learn .NET MAUI - Full Course for Beginners](https://www.youtube.com/watch?v=DuNLR_NJv8U): Tutorial cobrindo o básico, do início ao fim, em 4h. Ótimo ponto de partida.
 - [.NET MAUI Samples](https://github.com/dotnet/maui-samples)
+- [Treinamentos da Microsoft](https://learn.microsoft.com/pt-br/training/paths/build-apps-with-dotnet-maui/?WT.mc_id=dotnet-29192-cxa)
 
 ## Canais do YouTube
 - [Gerald Versluis](https://www.youtube.com/c/GeraldVersluis)
