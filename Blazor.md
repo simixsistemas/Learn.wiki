@@ -5,6 +5,7 @@ Utilizado no novo projeto [Simix.Ponto.Cloud](https://github.com/simixsistemas/S
 ## Principais referências 📌
 - [Full Blazor Basics Tutorial (Complete Blazor Basics Series)](https://www.youtube.com/watch?v=c6ptybb_IM8): Tutorial cobrindo o básico, do início ao fim, em 3h. Ótimo ponto de partida.
 - [Blazor - app building workshop](https://github.com/dotnet-presentations/blazor-workshop)
+- [A reference .NET application implementing an eCommerce](https://github.com/dotnet/eshop)
 
 ## Canais do YouTube
 - [Just Blazor Programming](https://www.youtube.com/@justblazorprogramming)
